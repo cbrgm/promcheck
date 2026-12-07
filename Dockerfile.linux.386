@@ -1,4 +1,4 @@
-FROM i386/alpine:3.24 AS build
+FROM i386/alpine:3.25 AS build
 RUN apk add --no-cache ca-certificates
 
 FROM scratch
